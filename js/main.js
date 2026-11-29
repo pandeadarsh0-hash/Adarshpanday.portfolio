@@ -217,6 +217,23 @@ const PROJECTS_DATA = {
       'Tools Used: Adobe Premiere Pro & Adobe After Effects'
     ],
     metric: '9:16 Vertical (24s) // Premiere Pro & After Effects'
+  },
+  'project-6': {
+    id: 'project-6',
+    title: 'Burgrill ("Now in Mumbai") — F&B Brand & Launch Reel',
+    client: 'Burgrill (created for Servd by Swiggy) // Role: Video Editing, Pacing & Music Sync, Shot Sequencing, Brand Presentation',
+    category: 'F&B / SHORT-FORM BRAND REEL / COMMERCIAL & SOCIAL VIDEO',
+    year: '9:16 (30s)',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/J6hrOnYepPA?autoplay=1&rel=0&modestbranding=1',
+    isVertical: true,
+    description: 'A 30-second vertical F&B brand and launch reel for Burgrill created for Servd by Swiggy, combining store atmosphere, kitchen prep, hero food and packaging shots, and a "Burgrill now in Mumbai" end card driven by an upbeat soundtrack.',
+    services: [
+      'Brand & Space Intro: Establishes Burgrill\'s playful identity and "Grilled > Fried" positioning right away through storefront signage and interior wall copy.',
+      'Sensory Kitchen & Menu Progression: Moves from sauce and burger assembly plus frying action into a full spread of burgers, bowls, fries, wraps, and custom packaging to build appetite and visual variety.',
+      'Clean Launch Close: Finishes on a high-contrast "Burgrill now in Mumbai" closing frame paced to the track.',
+      'Tools Used: Adobe Premiere Pro & Adobe After Effects'
+    ],
+    metric: '9:16 Vertical (30s) // Premiere Pro & After Effects'
   }
 };
 
