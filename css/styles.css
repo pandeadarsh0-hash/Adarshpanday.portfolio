@@ -42,8 +42,8 @@
   --font-script: 'Caveat', cursive;
 
   /* Layout Dimensions */
-  --container-max: 1480px;
-  --container-padding: 28px;
+  --container-max: 1560px;
+  --container-padding: 20px;
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -1027,8 +1027,8 @@ button {
 
 .selected-work-title {
   font-family: var(--font-serif);
-  font-size: clamp(2.8rem, 5vw, 4.2rem);
-  line-height: 1.02;
+  font-size: clamp(1.85rem, 3vw, 2.4rem);
+  line-height: 1.05;
   font-weight: 400;
   color: var(--text-primary);
 }
@@ -1386,7 +1386,7 @@ button {
    Contact Section
    ========================================================================== */
 .contact-section {
-  padding: 100px 0;
+  padding: 44px 0;
   background: #ffffff;
 }
 
@@ -1647,7 +1647,7 @@ button {
 .editorial-site-footer {
   background: #0f172a;
   color: #ffffff;
-  padding: 80px 0 30px;
+  padding: 44px 0 24px;
   position: relative;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
@@ -2132,7 +2132,7 @@ button {
    Simplified Layout: Compact About + Works (Reels & Promotional) + Contact
    ========================================================================== */
 .compact-about-section {
-  padding: 96px 0 28px;
+  padding: 84px 0 18px;
   background: #ffffff;
 }
 
@@ -2241,25 +2241,25 @@ button {
    Two-Row Works Showcase: Portrait Line (Top) + Landscape Line (Bottom)
    ========================================================================== */
 .promotional-section.selected-work-section {
-  padding: 40px 0 64px;
+  padding: 24px 0 40px;
 }
 
 .promotional-section .selected-work-header {
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 
 .works-split-showcase {
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 20px;
 }
 
 .works-portrait-side {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 230px));
-  gap: 18px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
   align-items: start;
-  padding-bottom: 24px;
+  padding-bottom: 20px;
   border-bottom: 1px solid var(--border-subtle);
 }
 
