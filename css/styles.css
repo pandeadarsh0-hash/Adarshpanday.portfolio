@@ -2236,3 +2236,53 @@ button {
   border-top: 1px solid var(--border-subtle);
   border-bottom: 1px solid var(--border-subtle);
 }
+
+/* ==========================================================================
+   Two-Side Works Split Showcase: Portrait (9:16) vs Landscape (16:9)
+   ========================================================================== */
+.works-split-showcase {
+  display: grid;
+  grid-template-columns: 310px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.works-portrait-side {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.works-portrait-side .portrait-card .media-thumbnail {
+  aspect-ratio: 9 / 16;
+  height: auto;
+}
+
+.works-landscape-side {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.works-landscape-side .media-thumbnail {
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+
+@media (max-width: 1024px) {
+  .works-split-showcase {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .works-portrait-side {
+    max-width: 340px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .works-landscape-side {
+    grid-template-columns: 1fr;
+  }
+}
