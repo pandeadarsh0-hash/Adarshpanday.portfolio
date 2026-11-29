@@ -251,6 +251,23 @@ const PROJECTS_DATA = {
       'Tools Used: Adobe After Effects & Adobe Premiere Pro'
     ],
     metric: '9:16 Vertical Reel // 60 FPS'
+  },
+  'project-8': {
+    id: 'project-8',
+    title: 'Burgrill Mumbai Launch — Voiceover F&B & Menu Spotlight Reel',
+    client: 'Burgrill (created for Servd by Swiggy) // Role: Narrative Video Editing, Motion Graphics (Intro Map & End Card), Dynamic Subtitles, A-Roll/B-Roll Pacing, Audio Mixing',
+    category: 'F&B / CREATOR-LED BRAND REEL / MOTION GRAPHICS & NARRATIVE EDIT',
+    year: '9:16 (58s)',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/os45BHdV9bM?autoplay=1&rel=0&modestbranding=1',
+    isVertical: true,
+    description: 'A 58-second voiceover-driven vertical brand and menu spotlight reel celebrating Burgrill’s Mumbai launch, blending a custom motion-graphic opener, creator tasting A-roll, appetizing food b-roll, and synchronized captions to sustain retention across a full-minute edit.',
+    services: [
+      'Motion-Graphic Hook & Close: Opens with an animated India map counter highlighting 70+ outlets before transitioning into the storefront sign, and wraps with an animated brand logo end card.',
+      'Beat-Matched Menu Storytelling: Aligns voiceover callouts—from grilled burgers and bucket fries to paneer, vegan mock-meat, and high-protein rice bowls—with tight product close-ups and on-camera tasting reactions.',
+      'Mobile-First Subtitles & Audio Mix: Features clean, rhythm-synced captions and balanced voiceover/music levels optimized for silent or sound-on social feeds.',
+      'Tools Used: Adobe Premiere Pro & Adobe After Effects'
+    ],
+    metric: '9:16 Vertical (58s) // Premiere Pro & After Effects'
   }
 };
 

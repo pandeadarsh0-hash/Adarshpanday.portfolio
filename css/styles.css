@@ -2256,7 +2256,7 @@ button {
 
 .works-portrait-side {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(185px, 215px));
+  grid-template-columns: repeat(4, minmax(0, 235px));
   gap: 18px;
   align-items: start;
   padding-bottom: 24px;
@@ -2330,6 +2330,7 @@ button {
 }
 
 @media (max-width: 1180px) {
+  .works-portrait-side,
   .works-landscape-side {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
