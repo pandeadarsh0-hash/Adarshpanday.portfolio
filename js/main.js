@@ -234,6 +234,23 @@ const PROJECTS_DATA = {
       'Tools Used: Adobe Premiere Pro & Adobe After Effects'
     ],
     metric: '9:16 Vertical (30s) // Premiere Pro & After Effects'
+  },
+  'project-7': {
+    id: 'project-7',
+    title: 'Motion Graphics & Dynamic Visual Reel',
+    client: 'Adarsh Panday // Role: Motion Graphics Designer & Video Editor',
+    category: '9:16 VERTICAL REEL / MOTION GRAPHICS',
+    year: '2026',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/gQ494GhoXJI?autoplay=1&rel=0&modestbranding=1',
+    isVertical: true,
+    description: 'A fast-paced, high-retention vertical showcase demonstrating dynamic 2D vector animations, seamless transitions, kinetic typography, beat-synced cuts, and rhythmic editorial pacing designed for modern digital feeds.',
+    services: [
+      'High-Impact Motion Graphics & 2D Vector Animation',
+      'Kinetic Typography & Rhythmic Visual Storytelling',
+      'Beat-Synced Editorial Cuts & Sound Design',
+      'Tools Used: Adobe After Effects & Adobe Premiere Pro'
+    ],
+    metric: '9:16 Vertical Reel // 60 FPS'
   }
 };
 
