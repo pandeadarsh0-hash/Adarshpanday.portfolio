@@ -42,8 +42,8 @@
   --font-script: 'Caveat', cursive;
 
   /* Layout Dimensions */
-  --container-max: 1240px;
-  --container-padding: 24px;
+  --container-max: 1480px;
+  --container-padding: 28px;
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -2240,17 +2240,25 @@ button {
 /* ==========================================================================
    Two-Side Works Split Showcase: Portrait (9:16) vs Landscape (16:9)
    ========================================================================== */
+.promotional-section.selected-work-section {
+  padding: 56px 0 72px;
+}
+
+.promotional-section .selected-work-header {
+  margin-bottom: 32px;
+}
+
 .works-split-showcase {
   display: grid;
-  grid-template-columns: 310px 1fr;
-  gap: 36px;
+  grid-template-columns: minmax(360px, 440px) 1fr;
+  gap: 28px;
   align-items: start;
 }
 
 .works-portrait-side {
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
 }
 
 .works-portrait-side .portrait-card .media-thumbnail {
@@ -2260,8 +2268,8 @@ button {
 
 .works-landscape-side {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 28px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
 }
 
 .works-landscape-side .media-thumbnail {
@@ -2269,20 +2277,80 @@ button {
   height: auto;
 }
 
-@media (max-width: 1024px) {
+/* Compact Card Sizing */
+.works-split-showcase .media-badge-top {
+  top: 10px;
+  left: 10px;
+  right: 10px;
+}
+
+.works-split-showcase .category-chip,
+.works-split-showcase .year-chip {
+  font-size: 0.62rem;
+  padding: 3px 8px;
+}
+
+.works-split-showcase .media-info {
+  padding: 14px 16px;
+}
+
+.works-split-showcase .project-title-row {
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.works-split-showcase .media-title {
+  font-size: 0.96rem;
+  line-height: 1.28;
+}
+
+.works-split-showcase .card-arrow-link {
+  font-size: 1rem;
+}
+
+.works-split-showcase .media-client {
+  font-size: 0.68rem;
+  margin-bottom: 8px;
+}
+
+.works-split-showcase .media-snippet {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  margin-bottom: 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.works-split-showcase .media-tags {
+  gap: 5px;
+}
+
+.works-split-showcase .media-tags span {
+  font-size: 0.65rem;
+  padding: 2px 7px;
+}
+
+@media (max-width: 1120px) {
   .works-split-showcase {
     grid-template-columns: 1fr;
-    gap: 36px;
+    gap: 28px;
   }
   .works-portrait-side {
-    max-width: 340px;
+    max-width: 480px;
     width: 100%;
-    margin: 0 auto;
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 640px) {
+  .works-portrait-side {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 100%;
+  }
   .works-landscape-side {
     grid-template-columns: 1fr;
+    gap: 16px;
   }
 }
