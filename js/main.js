@@ -200,6 +200,23 @@ const PROJECTS_DATA = {
       'Brand Cohesion (High-End Corporate Tech Aesthetic & Gradients)'
     ],
     metric: 'AI Commercial // 4K 60 FPS Cut'
+  },
+  'project-5': {
+    id: 'project-5',
+    title: 'Dr. Nilanjana’s Dental Care — Invisalign Open Day Reel',
+    client: 'Dr. Nilanjana’s Dental Care // Role: Video Editing, Motion Typography, Pacing & Sound Sync, Layout & End-Card Design',
+    category: 'SHORT-FORM SOCIAL AD / MOTION TYPOGRAPHY / BRAND PROMO',
+    year: '9:16 (24s)',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/nhU6t0H587Y?autoplay=1&rel=0&modestbranding=1',
+    isVertical: true,
+    description: 'A 24-second conversion-focused vertical promotional reel created for a seasonal Invisalign Open Day event, designed to hold viewer attention through kinetic typography, rhythmic voiceover sync, and clear visual hierarchy.',
+    services: [
+      'Hook & Pacing: Opens immediately with bold serif typography synced to voiceover to establish the core value proposition in the first 3 seconds.',
+      'Scannable Visual Hierarchy: Uses a clean light-grid background with high-contrast yellow highlight blocks and radial motion accents to make event details, free consultation perks, and the ₹15,000 offer easy to scan on mobile.',
+      'Conversion End-Card: Closes with clear contact details, clinic address, and a direct booking call-to-action.',
+      'Tools Used: Adobe Premiere Pro & Adobe After Effects'
+    ],
+    metric: '9:16 Vertical (24s) // Premiere Pro & After Effects'
   }
 };
 
