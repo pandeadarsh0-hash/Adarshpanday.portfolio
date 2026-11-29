@@ -2129,31 +2129,85 @@ button {
 }
 
 /* ==========================================================================
-   Simplified Layout: Short About + Reel Projects + Promotional Content
+   Simplified Layout: Compact About + Works (Reels & Promotional) + Contact
    ========================================================================== */
-.short-about-section {
-  padding-bottom: 84px;
+.compact-about-section {
+  padding: 108px 0 40px;
+  background: #ffffff;
 }
 
-.short-about-footer {
+.compact-about-grid {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.compact-about-main {
+  max-width: 680px;
+}
+
+.compact-about-main .hero-eyebrow-pill {
+  margin-bottom: 12px;
+}
+
+.compact-about-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin: 0 0 14px 0;
+  text-transform: uppercase;
+}
+
+.compact-about-bio {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.compact-about-aside {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  margin-top: 24px;
+  align-items: flex-end;
+  gap: 8px;
+  text-align: right;
 }
 
-.short-about-footer .hero-micro-meta {
-  margin-top: 0;
+.compact-about-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
 }
 
-.short-about-frame {
-  width: 100%;
-  max-width: 440px;
-  margin: 0 auto;
+.compact-about-meta a {
+  color: var(--blue-primary);
+  font-weight: 700;
+}
+
+.compact-about-meta a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .compact-about-section {
+    padding: 96px 0 32px;
+  }
+  .compact-about-aside {
+    align-items: flex-start;
+    text-align: left;
+  }
 }
 
 .reels-showcase-section {
-  padding: 88px 0;
+  padding: 56px 0 88px;
   background: #ffffff;
   border-top: 1px solid var(--border-subtle);
 }

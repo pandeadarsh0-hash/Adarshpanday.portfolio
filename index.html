@@ -86,7 +86,7 @@
       <nav class="desktop-nav" aria-label="Main Navigation">
         <ul class="nav-links">
           <li><a href="#about" class="nav-link active">About</a></li>
-          <li><a href="#reels" class="nav-link">Reel Projects</a></li>
+          <li><a href="#works" class="nav-link">Works</a></li>
           <li><a href="#promotional" class="nav-link">Promotional</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
@@ -110,8 +110,8 @@
   <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation Drawer" aria-hidden="true">
     <div class="drawer-content">
       <ul class="mobile-links">
-        <li><a href="#about" class="mobile-nav-link">About Me</a></li>
-        <li><a href="#reels" class="mobile-nav-link">Reel Projects</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#works" class="mobile-nav-link">Reel Works</a></li>
         <li><a href="#promotional" class="mobile-nav-link">Promotional Content</a></li>
         <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
       </ul>
@@ -124,89 +124,38 @@
 
   <main id="main-content">
     
-    <!-- Short About Me / Intro Section -->
-    <section class="hero-section short-about-section" id="about" aria-labelledby="hero-title">
-      <div class="container hero-editorial-grid">
-        
-        <!-- Left Column: Short About Me & Quick Links -->
-        <div class="hero-text-col">
+    <!-- Short About Section -->
+    <section class="compact-about-section" id="about" aria-labelledby="hero-title">
+      <div class="container compact-about-grid">
+        <div class="compact-about-main">
           <div class="hero-eyebrow-pill">
             <span class="eyebrow-star" aria-hidden="true">✦</span>
             <span>VIDEO EDITOR & MOTION GRAPHICS DESIGNER</span>
           </div>
-
-          <div class="hero-title-wrap">
-            <h1 class="hero-display-stacked" id="hero-title">
-              <span class="hero-word">ADARSH</span>
-              <span class="hero-word">PANDAY</span>
-            </h1>
-
-            <!-- Rotating Retro Stamp Badge -->
-            <div class="rotating-stamp" aria-hidden="true">
-              <svg viewBox="0 0 120 120" class="stamp-svg" width="90" height="90">
-                <path id="stampCirclePath" d="M 60, 60 m -45, 0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0" fill="none"/>
-                <text font-family="'Space Mono', monospace" font-size="10.5" font-weight="700" fill="#2563eb" letter-spacing="2.5">
-                  <textPath href="#stampCirclePath" startOffset="0%">★ MOTION ★ EDITING ★ STORY ★ PUNE </textPath>
-                </text>
-                <circle cx="60" cy="60" r="16" fill="#2563eb"/>
-                <polygon points="60,49 63,56 71,56 65,61 67,68 60,64 53,68 55,61 49,56 57,56" fill="#ffffff"/>
-              </svg>
-            </div>
-          </div>
-
-          <p class="hero-editorial-lead">
-            I'm Adarsh Panday, a Video Editor & Motion Graphics Designer based in Pune, India. Using <strong>After Effects</strong> and <strong>Premiere Pro</strong>, I craft high-retention 9:16 reels, kinetic typography, and dynamic promotional videos that turn ideas into engaging visual stories.
+          <h1 class="compact-about-title" id="hero-title">ADARSH PANDAY</h1>
+          <p class="compact-about-bio">
+            Video Editor & Motion Graphics Designer based in Pune, India. Crafting high-retention 9:16 reels and dynamic promotional content using <strong>After Effects</strong> and <strong>Premiere Pro</strong>.
           </p>
-
-          <div class="hero-cta-row">
-            <a href="#reels" class="btn btn-primary pill-btn btn-lg">
-              <span>Reel Projects</span>
-              <span class="btn-arrow" aria-hidden="true">↓</span>
-            </a>
-            <a href="#promotional" class="btn btn-secondary pill-btn btn-lg">
-              <span>Promotional Content</span>
-              <span class="btn-arrow" aria-hidden="true">↓</span>
-            </a>
-          </div>
-
-          <!-- Signature & Quick Meta -->
-          <div class="short-about-footer">
-            <div class="author-signature" aria-label="Adarsh Panday Signature">Adarsh Panday</div>
-            <div class="hero-micro-meta">
-              <span>📍 Pune, India // Global Remote</span>
-              <span>•</span>
-              <a href="mailto:adarshanilpanday@gmail.com">adarshanilpanday@gmail.com</a>
-            </div>
+        </div>
+        <div class="compact-about-aside">
+          <div class="author-signature" aria-label="Adarsh Panday Signature">Adarsh Panday</div>
+          <div class="compact-about-meta">
+            <span>📍 Pune, India // Global Remote</span>
+            <a href="mailto:adarshanilpanday@gmail.com">adarshanilpanday@gmail.com</a>
           </div>
         </div>
-
-        <!-- Right Column: Studio Portrait Framing -->
-        <div class="hero-visual-col">
-          <div class="about-image-frame short-about-frame">
-            <img src="assets/images/hero_showreel.jpg" alt="Adarsh Panday Video Editing & Motion Graphics Suite" class="about-studio-img" loading="eager" width="600" height="450">
-            <div class="about-doodle-crown" aria-hidden="true">
-              <svg width="48" height="32" viewBox="0 0 60 40" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 32L12 12L25 24L35 8L48 24L55 12L55 32Z"/>
-              </svg>
-            </div>
-            <div class="about-photo-caption">
-              <span>ADARSH PANDAY // MOTION SUITE</span>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
-    <!-- Section 1: Reel Projects (9:16 Vertical Showcase) -->
-    <section class="reels-showcase-section" id="reels" aria-labelledby="reels-title">
+    <!-- Section 1: Works — Reel Works (9:16 Vertical Showcase) -->
+    <section class="reels-showcase-section" id="works" aria-labelledby="reels-title">
       <div class="container">
         <div class="selected-work-header">
           <div class="selected-title-block">
-            <span class="selected-tag-mini">01 // SHORT-FORM & VERTICAL</span>
+            <span class="selected-tag-mini">01 // WORKS — REELS</span>
             <h2 class="selected-work-title" id="reels-title">
               Reel<br>
-              <span class="italic-serif text-blue">projects</span>
+              <span class="italic-serif text-blue">works</span>
             </h2>
           </div>
           <p class="section-side-desc">
@@ -268,14 +217,14 @@
         <!-- Top Row: Editorial Left Title & Description -->
         <div class="selected-work-header">
           <div class="selected-title-block">
-            <span class="selected-tag-mini">02 // COMMERCIAL & BRANDS</span>
+            <span class="selected-tag-mini">02 // WORKS — PROMOTIONAL</span>
             <h2 class="selected-work-title" id="promotional-title">
               Promotional<br>
               <span class="italic-serif text-blue">content</span>
             </h2>
           </div>
           <a href="#contact" class="btn btn-primary pill-btn">
-            <span>Inquire for New Projects</span>
+            <span>Inquire for New Works</span>
             <span class="btn-arrow" aria-hidden="true">→</span>
           </a>
         </div>
@@ -568,8 +517,8 @@
         <div class="footer-col">
           <span class="footer-col-heading">NAVIGATION</span>
           <ul class="footer-nav-list">
-            <li><a href="#about">About Me</a></li>
-            <li><a href="#reels">Reel Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#works">Works</a></li>
             <li><a href="#promotional">Promotional Content</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
@@ -579,8 +528,8 @@
         <div class="footer-col">
           <span class="footer-col-heading">SHOWCASE</span>
           <ul class="footer-nav-list">
-            <li><a href="#reels">9:16 Vertical Reels</a></li>
-            <li><a href="#promotional">Promotional Videos</a></li>
+            <li><a href="#works">9:16 Reel Works</a></li>
+            <li><a href="#promotional">Promotional Content</a></li>
             <li><a href="#contact">Start a Project</a></li>
           </ul>
         </div>
