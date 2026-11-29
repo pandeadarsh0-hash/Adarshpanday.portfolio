@@ -268,6 +268,23 @@ const PROJECTS_DATA = {
       'Tools Used: Adobe Premiere Pro & Adobe After Effects'
     ],
     metric: '9:16 Vertical (58s) // Premiere Pro & After Effects'
+  },
+  'project-9': {
+    id: 'project-9',
+    title: 'Guru AI Labs ("Revenue & Retention Suite") — Timeline & Motion Breakdown',
+    client: 'Guru AI Labs (Revenue & Retention Suite) // Role: Video Editing, Motion Graphics & Compositing, Multi-Layer Timeline & Workflow',
+    category: 'BEHIND-THE-SCENES / PROCESS BREAKDOWN / MOTION GRAPHICS & EXPLAINER',
+    year: '58s Showcase',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/g_ZIeZZlWiA?autoplay=1&rel=0&modestbranding=1',
+    isVertical: true,
+    description: 'A 58-second behind-the-scenes timeline showcase for Guru AI Labs\' Revenue and Retention Suite, revealing how the edit and motion layers come together—from the ad-spend and checkout drop-off hook to the four AI agents (Discovery, Recovery, Post-Purchase, and Loyalty) and the guru-ailabs.com closing card.',
+    services: [
+      'Under-the-Hood Timeline Visibility: Pairs the visual sequence with live timeline and layer tracks so viewers can see pacing, transitions, and motion elements taking shape in real time.',
+      'Structured Narrative & Agent Breakdown: Tracks the story arc from conversion drop-off into the four core AI agent modules, messaging/notification touchpoints, and final brand CTA.',
+      'Cross-App Production Craft: Highlights structured editing and motion compositing across Premiere Pro and After Effects.',
+      'Tools Used: Adobe Premiere Pro & Adobe After Effects'
+    ],
+    metric: 'Timeline & Compositing Showcase (58s) // Premiere Pro & AE'
   }
 };
 
