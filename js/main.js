@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initMediaGallery();
   initProjectModal();
+  initClientFeedback();
   initContactForm();
   initSmoothScroll();
 });
@@ -425,14 +426,223 @@ function initProjectModal() {
 }
 
 /* ==========================================================================
-   6. Minimal Contact Form & Interaction
+   Shared Toast Notification Helper
+   ========================================================================== */
+function showToast(title, msg) {
+  const toast = document.getElementById('toastNotification');
+  if (!toast) return;
+  const toastTitle = document.getElementById('toastTitle');
+  const toastMessage = document.getElementById('toastMessage');
+
+  if (toastTitle) toastTitle.textContent = title;
+  if (toastMessage) toastMessage.textContent = msg;
+
+  toast.classList.add('active');
+
+  setTimeout(() => {
+    toast.classList.remove('active');
+  }, 5000);
+}
+
+/* ==========================================================================
+   6. Client Feedback Showcase & Submission
+   ========================================================================== */
+function initClientFeedback() {
+  const feedbackForm = document.getElementById('feedbackForm');
+  const feedbackGrid = document.getElementById('feedbackGrid');
+  const emptyState = document.getElementById('feedbackEmptyState');
+  const ratingBtns = document.querySelectorAll('#ratingSelector .star-btn');
+  const ratingInput = document.getElementById('feedbackRatingInput');
+  const ratingLabelText = document.getElementById('ratingLabelText');
+  const copyLinkBtn = document.getElementById('copyFeedbackLinkBtn');
+  const submitBtn = document.getElementById('feedbackSubmitBtn');
+
+  const STORAGE_KEY = 'spotlyt_client_feedback_v1';
+
+  // Copy direct feedback link for clients
+  if (copyLinkBtn) {
+    copyLinkBtn.addEventListener('click', () => {
+      const url = `${window.location.origin}${window.location.pathname}#feedback`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
+          showToast('Client Link Copied!', 'Share this direct link with clients so they can submit a review.');
+        }).catch(() => {
+          showToast('Shareable Link', url);
+        });
+      } else {
+        showToast('Shareable Link', url);
+      }
+    });
+  }
+
+  // Interactive Star Rating
+  let currentRating = 5;
+  ratingBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentRating = Number(btn.getAttribute('data-rating')) || 5;
+      if (ratingInput) ratingInput.value = String(currentRating);
+      if (ratingLabelText) ratingLabelText.textContent = `${currentRating} / 5`;
+
+      ratingBtns.forEach(b => {
+        const val = Number(b.getAttribute('data-rating'));
+        b.classList.toggle('active', val <= currentRating);
+      });
+    });
+  });
+
+  function loadStoredFeedback() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      return raw ? JSON.parse(raw) : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function renderFeedbackCards() {
+    if (!feedbackGrid) return;
+    const items = loadStoredFeedback();
+    if (!items.length) return;
+
+    if (emptyState) emptyState.style.display = 'none';
+    feedbackGrid.querySelectorAll('.feedback-card-dynamic').forEach(el => el.remove());
+
+    items.forEach(item => {
+      const card = document.createElement('article');
+      card.className = 'feedback-card feedback-card-dynamic';
+
+      const stars = document.createElement('div');
+      stars.className = 'feedback-stars';
+      const count = Math.max(1, Math.min(5, Number(item.rating) || 5));
+      stars.setAttribute('aria-label', `${count} out of 5 stars`);
+      stars.textContent = '★'.repeat(count) + '☆'.repeat(5 - count);
+
+      const quote = document.createElement('p');
+      quote.className = 'feedback-quote';
+      quote.textContent = `“${item.message}”`;
+
+      const authorRow = document.createElement('div');
+      authorRow.className = 'feedback-author-row';
+
+      const info = document.createElement('div');
+      const nameEl = document.createElement('div');
+      nameEl.className = 'feedback-author-name';
+      nameEl.textContent = item.name;
+
+      const roleEl = document.createElement('div');
+      roleEl.className = 'feedback-author-role';
+      roleEl.textContent = item.company ? item.company : 'Verified Client';
+
+      info.appendChild(nameEl);
+      info.appendChild(roleEl);
+      authorRow.appendChild(info);
+
+      card.appendChild(stars);
+      card.appendChild(quote);
+      card.appendChild(authorRow);
+
+      feedbackGrid.appendChild(card);
+    });
+  }
+
+  renderFeedbackCards();
+
+  if (!feedbackForm) return;
+
+  feedbackForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const nameInput = document.getElementById('feedbackName');
+    const companyInput = document.getElementById('feedbackCompany');
+    const messageInput = document.getElementById('feedbackMessage');
+    const nameError = document.getElementById('feedbackNameError');
+    const messageError = document.getElementById('feedbackMessageError');
+
+    if (nameError) nameError.textContent = '';
+    if (messageError) messageError.textContent = '';
+
+    let valid = true;
+    if (!nameInput || !nameInput.value.trim()) {
+      if (nameError) nameError.textContent = 'Please enter your name.';
+      valid = false;
+    }
+    if (!messageInput || !messageInput.value.trim()) {
+      if (messageError) messageError.textContent = 'Please write a short review.';
+      valid = false;
+    }
+    if (!valid) return;
+
+    const newItem = {
+      name: nameInput.value.trim(),
+      company: companyInput ? companyInput.value.trim() : '',
+      rating: currentRating,
+      message: messageInput.value.trim()
+    };
+
+    const originalHTML = submitBtn ? submitBtn.innerHTML : '';
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>Submitting...</span>';
+    }
+
+    const accessKeyInput = document.getElementById('feedbackAccessKey');
+    const accessKey = (accessKeyInput && accessKeyInput.value.trim()) || '7ac69fe8-457e-4a24-9cdf-741a0567d50d';
+
+    const formData = new FormData(feedbackForm);
+    if (!formData.get('access_key')) formData.append('access_key', accessKey);
+    formData.set('rating', `${newItem.rating} / 5 Stars`);
+
+    const saveAndFinish = () => {
+      const existing = loadStoredFeedback();
+      existing.unshift(newItem);
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(existing.slice(0, 12)));
+      } catch {}
+      renderFeedbackCards();
+      feedbackForm.reset();
+      if (accessKeyInput) accessKeyInput.value = accessKey;
+      currentRating = 5;
+      if (ratingInput) ratingInput.value = '5';
+      if (ratingLabelText) ratingLabelText.textContent = '5 / 5';
+      ratingBtns.forEach(b => b.classList.add('active'));
+    };
+
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: formData
+    })
+    .then(res => res.json())
+    .then(data => {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalHTML;
+      }
+      saveAndFinish();
+      if (data.success) {
+        showToast(`Thank you, ${newItem.name.split(' ')[0]}!`, 'Your feedback has been sent to Adarsh and previewed below.');
+      } else {
+        showToast('Feedback Recorded', 'Previewed locally! You can also email adarshanilpanday@gmail.com directly.');
+      }
+    })
+    .catch(() => {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalHTML;
+      }
+      saveAndFinish();
+      showToast('Feedback Saved Locally', 'Unable to reach mail server right now, but your review preview is shown.');
+    });
+  });
+}
+
+/* ==========================================================================
+   7. Minimal Contact Form & Interaction
    ========================================================================== */
 function initContactForm() {
   const form = document.getElementById('contactForm');
   const serviceChips = document.querySelectorAll('#serviceChips .chip');
   const budgetPills = document.querySelectorAll('#budgetPills .budget-pill');
   const submitBtn = document.getElementById('submitBtn');
-  const toast = document.getElementById('toastNotification');
 
   serviceChips.forEach(chip => {
     chip.addEventListener('click', () => {
@@ -588,25 +798,10 @@ function initContactForm() {
       });
     }
   });
-
-  function showToast(title, msg) {
-    if (!toast) return;
-    const toastTitle = document.getElementById('toastTitle');
-    const toastMessage = document.getElementById('toastMessage');
-
-    if (toastTitle) toastTitle.textContent = title;
-    if (toastMessage) toastMessage.textContent = msg;
-
-    toast.classList.add('active');
-
-    setTimeout(() => {
-      toast.classList.remove('active');
-    }, 5000);
-  }
 }
 
 /* ==========================================================================
-   7. Smooth Scroll Navigation Helpers
+   8. Smooth Scroll Navigation Helpers
    ========================================================================== */
 function initSmoothScroll() {
   const backToTop = document.getElementById('backToTop');
