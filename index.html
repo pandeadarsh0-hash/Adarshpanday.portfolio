@@ -87,7 +87,6 @@
         <ul class="nav-links">
           <li><a href="#about" class="nav-link active">About</a></li>
           <li><a href="#works" class="nav-link">Works</a></li>
-          <li><a href="#feedback" class="nav-link">Feedback</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
@@ -112,7 +111,6 @@
       <ul class="mobile-links">
         <li><a href="#about" class="mobile-nav-link">About</a></li>
         <li><a href="#works" class="mobile-nav-link">Works</a></li>
-        <li><a href="#feedback" class="mobile-nav-link">Feedback</a></li>
         <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
       </ul>
       <div class="drawer-footer">
@@ -455,91 +453,6 @@
       </div>
     </section>
 
-    <!-- Client Feedback Section -->
-    <section class="feedback-section" id="feedback" aria-labelledby="feedback-title">
-      <div class="container">
-        <div class="selected-work-header feedback-header">
-          <div class="selected-title-block">
-            <span class="selected-tag-mini">02 // CLIENT FEEDBACK</span>
-            <h2 class="selected-work-title" id="feedback-title">Client <span class="italic-serif text-blue">feedback</span></h2>
-          </div>
-          <button type="button" class="btn btn-secondary pill-btn btn-sm" id="copyFeedbackLinkBtn" aria-label="Copy direct feedback link to share with clients">
-            <span>Copy Client Link</span>
-            <span class="btn-arrow" aria-hidden="true">↗</span>
-          </button>
-        </div>
-
-        <div class="feedback-layout">
-          <!-- Left: Client Reviews Grid -->
-          <div class="feedback-cards-col" id="feedbackGrid" aria-live="polite">
-            <div class="feedback-empty-card" id="feedbackEmptyState">
-              <div class="feedback-stars" aria-label="5 out of 5 stars">★★★★★</div>
-              <p class="feedback-quote">“Worked together on a reel or promotional edit? Share a quick review using the form—your feedback helps future clients and goes straight to my inbox.”</p>
-              <div class="feedback-author-row">
-                <div>
-                  <div class="feedback-author-name">Open for Client Reviews</div>
-                  <div class="feedback-author-role">Verified submissions appear here &amp; notify Adarsh directly</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Interactive Share Feedback Form -->
-          <div class="feedback-form-col">
-            <div class="form-container-card feedback-form-card">
-              <header class="form-header feedback-form-header">
-                <h3 class="form-card-title">Share Your Feedback</h3>
-                <span class="form-step-indicator">Client Review</span>
-              </header>
-
-              <form id="feedbackForm" class="inquiry-form feedback-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
-                <input type="hidden" name="access_key" id="feedbackAccessKey" value="7ac69fe8-457e-4a24-9cdf-741a0567d50d">
-                <input type="hidden" name="subject" value="New Client Feedback Submitted - Adarsh Panday Portfolio">
-                <input type="hidden" name="from_name" value="Adarsh Panday Portfolio Client Feedback">
-                <input type="hidden" name="rating" id="feedbackRatingInput" value="5">
-
-                <!-- Star Rating Selector -->
-                <div class="form-group">
-                  <label class="form-group-label" id="label-rating">RATING:</label>
-                  <div class="rating-selector" id="ratingSelector" role="radiogroup" aria-labelledby="label-rating">
-                    <button type="button" class="star-btn active" data-rating="1" aria-label="1 Star">★</button>
-                    <button type="button" class="star-btn active" data-rating="2" aria-label="2 Stars">★</button>
-                    <button type="button" class="star-btn active" data-rating="3" aria-label="3 Stars">★</button>
-                    <button type="button" class="star-btn active" data-rating="4" aria-label="4 Stars">★</button>
-                    <button type="button" class="star-btn active" data-rating="5" aria-label="5 Stars">★</button>
-                    <span class="rating-label-text" id="ratingLabelText">5 / 5</span>
-                  </div>
-                </div>
-
-                <div class="form-row-2">
-                  <div class="input-field">
-                    <label for="feedbackName">YOUR NAME *</label>
-                    <input type="text" id="feedbackName" name="name" placeholder="Your Name" required autocomplete="name">
-                    <span class="field-error" id="feedbackNameError" role="alert"></span>
-                  </div>
-                  <div class="input-field">
-                    <label for="feedbackCompany">BRAND / COMPANY</label>
-                    <input type="text" id="feedbackCompany" name="company" placeholder="Brand or Role (Optional)">
-                  </div>
-                </div>
-
-                <div class="input-field">
-                  <label for="feedbackMessage">YOUR FEEDBACK *</label>
-                  <textarea id="feedbackMessage" name="message" rows="3" placeholder="How was your experience working together on the video or motion graphics?" required></textarea>
-                  <span class="field-error" id="feedbackMessageError" role="alert"></span>
-                </div>
-
-                <button type="submit" class="btn btn-primary btn-block submit-btn" id="feedbackSubmitBtn">
-                  <span class="btn-text">Submit Feedback</span>
-                  <span class="btn-arrow" aria-hidden="true">→</span>
-                </button>
-              </form>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Contact Section -->
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
       <div class="container">
@@ -547,7 +460,7 @@
         <div class="contact-grid">
           <!-- Left Column: Direct Contact Info from Resume -->
           <aside class="contact-info-col">
-            <div class="section-tag-simple">03 // DIRECT CONNECT</div>
+            <div class="section-tag-simple">02 // DIRECT CONNECT</div>
             <h2 class="section-title" id="contact-title">
               Let's craft your next <span class="text-blue italic-serif">masterpiece.</span>
             </h2>
@@ -699,7 +612,6 @@
           <ul class="footer-nav-list">
             <li><a href="#about">About</a></li>
             <li><a href="#works">Works</a></li>
-            <li><a href="#feedback">Feedback</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
@@ -709,7 +621,6 @@
           <span class="footer-col-heading">SHOWCASE</span>
           <ul class="footer-nav-list">
             <li><a href="#works">Selected Works</a></li>
-            <li><a href="#feedback">Share Feedback</a></li>
             <li><a href="#contact">Start a Project</a></li>
           </ul>
         </div>
