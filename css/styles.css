@@ -2280,7 +2280,7 @@ button {
 }
 
 /* ==========================================================================
-   Two-Row Works Showcase: Portrait Line (Top) + Landscape Line (Bottom)
+   Two-Side Works Showcase: Portrait (Left) & Landscape (Right)
    ========================================================================== */
 .promotional-section.selected-work-section {
   padding: 24px 0 40px;
@@ -2291,18 +2291,19 @@ button {
 }
 
 .works-split-showcase {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+  display: grid;
+  grid-template-columns: minmax(440px, 540px) 1fr;
+  gap: 24px;
+  align-items: start;
 }
 
 .works-portrait-side {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
   align-items: start;
-  padding-bottom: 20px;
-  border-bottom: 1px solid var(--border-subtle);
+  padding-right: 20px;
+  border-right: 1px solid var(--border-subtle);
 }
 
 .works-portrait-side .portrait-card .media-thumbnail {
@@ -2312,7 +2313,7 @@ button {
 
 .works-landscape-side {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
   align-items: start;
 }
@@ -2371,8 +2372,52 @@ button {
   display: none;
 }
 
+/* Extra-Compact Title Cards for Portrait (9:16) Videos */
+.works-portrait-side .portrait-card .media-badge-top {
+  top: 6px;
+  left: 6px;
+  right: 6px;
+}
+
+.works-portrait-side .portrait-card .category-chip,
+.works-portrait-side .portrait-card .year-chip {
+  font-size: 0.54rem;
+  padding: 2px 5px;
+}
+
+.works-portrait-side .portrait-card .media-info {
+  padding: 8px 10px;
+}
+
+.works-portrait-side .portrait-card .project-title-row {
+  gap: 4px;
+  margin-bottom: 2px;
+}
+
+.works-portrait-side .portrait-card .media-title {
+  font-size: 0.78rem;
+  line-height: 1.22;
+}
+
+.works-portrait-side .portrait-card .card-arrow-link {
+  font-size: 0.82rem;
+}
+
+.works-portrait-side .portrait-card .media-client {
+  font-size: 0.58rem;
+}
+
 @media (max-width: 1180px) {
+  .works-split-showcase {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
   .works-portrait-side {
+    padding-right: 0;
+    border-right: none;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-subtle);
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
@@ -2384,11 +2429,11 @@ button {
 @media (max-width: 640px) {
   .works-portrait-side {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+    gap: 10px;
   }
 
   .works-landscape-side {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 14px;
   }
 }
