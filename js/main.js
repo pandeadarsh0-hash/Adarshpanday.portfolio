@@ -285,6 +285,22 @@ const PROJECTS_DATA = {
       'Tools Used: Adobe Premiere Pro & Adobe After Effects'
     ],
     metric: 'Timeline & Compositing Showcase (58s) // Premiere Pro & AE'
+  },
+  'project-10': {
+    id: 'project-10',
+    title: 'Ghulmil Community — Animated Brand Intro & Logo Reveal',
+    client: 'Ghulmil Community // Role: AI Animation Workflow, Kinetic Typography, Logo Reveal Animation, Final Editing & Finishing',
+    category: 'BRAND INTRO / AI-ASSISTED 2D ANIMATION / MOTION GRAPHICS & LOGO STINGER',
+    year: '16:9 (17s)',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/VQTVZIPqf1k?autoplay=1&rel=0&modestbranding=1',
+    description: 'A 17-second animated brand intro and logo stinger for Ghulmil Community, combining AI-assisted flat-vector character animation with custom kinetic typography, camera pacing, and a clean logo reveal finished in After Effects and Premiere Pro.',
+    services: [
+      'Continuous Narrative Pan: Follows a backpacker walking past everyday scenes—cyclists, café conversations, a guitarist, and a remote worker—before arriving at the Ghulmil Community space where individual stories connect.',
+      'Kinetic Typography & Pacing: Syncs progressive on-screen copy ("We all live in our own little worlds, surrounded by our own stories, passions, and interests.") with the lateral camera movement so the message reads naturally without cluttering the illustration.',
+      'Hybrid AI + Post-Production Workflow: Combines AI-generated animation assets with After Effects motion design, custom "ghulmil" logo stinger animation, and Premiere Pro finishing.',
+      'Tools Used: AI Animation Tools, Adobe After Effects & Adobe Premiere Pro'
+    ],
+    metric: '16:9 Widescreen (17s) // AI + AE & Premiere Pro'
   }
 };
 
