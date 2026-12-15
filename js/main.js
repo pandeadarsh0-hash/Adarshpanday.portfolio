@@ -317,6 +317,21 @@ const PROJECTS_DATA = {
       'Tools Used: Adobe Premiere Pro & Adobe After Effects'
     ],
     metric: '9:16 Vertical (32s) // Premiere Pro & After Effects'
+  },
+  'project-12': {
+    id: 'project-12',
+    title: 'Ghulmil — "Don\'t Repeat My Mistake" (Christmas Night Event Reel)',
+    client: 'Ghulmil // Role: Video Editing, Comedy Pacing & Cut Gags, Captions & Motion Callouts, End-Card Presentation',
+    category: 'SOCIAL COMMUNITY REEL / COMEDY & EVENT PROMO / SHORT-FORM VIDEO',
+    year: '38s Video',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/89oRCsEzUDo?autoplay=1&rel=0&modestbranding=1',
+    description: 'A 38-second humorous social and event reel for Ghulmil that hooks viewers with the relatable challenge of making friends in a new city via dating apps, builds comedic momentum with visual gags and chat callouts, and transitions into a Christmas Night (19th December) community event CTA.',
+    services: [
+      'Hook & Comedic Pacing: Opens directly on "Don\'t repeat my mistake" and leans into relatable storytelling, reaction cuts, and a Dora punchline to keep retention high through the reveal.',
+      'Motion Callouts & Brand Identity: Combines synced subtitles, chat-bubble graphics, and a consistent top-right ghulmil mark before landing on a festive "ghulmil christmas night — 19th December" closing screen with "Comment IN for details" and "Link in bio" prompts.',
+      'Tools Used: Adobe Premiere Pro & Adobe After Effects'
+    ],
+    metric: 'Short-Form Social Video (38s) // Premiere Pro & AE'
   }
 };
 
