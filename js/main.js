@@ -301,6 +301,22 @@ const PROJECTS_DATA = {
       'Tools Used: AI Animation Tools, Adobe After Effects & Adobe Premiere Pro'
     ],
     metric: '16:9 Widescreen (17s) // AI + AE & Premiere Pro'
+  },
+  'project-11': {
+    id: 'project-11',
+    title: 'Ghulmil — Bengaluru Community Launch Reel',
+    client: 'Ghulmil // Role: Video Editing, Pacing & Rhythm, Dynamic Captions, Brand Framing',
+    category: 'SOCIAL COMMUNITY REEL / LAUNCH PROMO / VERTICAL VIDEO',
+    year: '9:16 (32s)',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/42oqWPQfsI0?autoplay=1&rel=0&modestbranding=1',
+    isVertical: true,
+    description: 'A 32-second vertical social and community launch reel for Ghulmil in Bengaluru, turning the relatable challenge of making friends in a new city into an energetic launch teaser with synced voiceover, dynamic captions, and a "coming soon" close.',
+    services: [
+      'Relatable Hook & Pacing: Opens on the everyday friction of building a social circle in a new city, using quick lifestyle cuts, hangout/nightlife energy, and synced voiceover to sustain attention.',
+      'Dynamic Captions & Brand Framing: Combines clear, high-readability kinetic captions with the ghulmil mark and a clean "coming soon" closing card tailored for Bengaluru.',
+      'Tools Used: Adobe Premiere Pro & Adobe After Effects'
+    ],
+    metric: '9:16 Vertical (32s) // Premiere Pro & After Effects'
   }
 };
 
