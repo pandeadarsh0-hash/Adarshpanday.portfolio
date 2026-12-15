@@ -332,6 +332,22 @@ const PROJECTS_DATA = {
       'Tools Used: Adobe Premiere Pro & Adobe After Effects'
     ],
     metric: 'Short-Form Social Video (38s) // Premiere Pro & AE'
+  },
+  'project-13': {
+    id: 'project-13',
+    title: 'Beyond the Surface — Ghat Visual Essay',
+    client: 'Role: Concept & Direction, Filming & Shot Selection, Video Editing, Pacing & Subtitles',
+    category: 'VISUAL ESSAY / DOCUMENTARY & ATMOSPHERIC SHORT / STORYTELLING',
+    year: '16:9 (47s)',
+    embedUrl: 'https://www.youtube-nocookie.com/embed/bEpmRJoWu88?autoplay=1&rel=0&modestbranding=1',
+    description: 'A 47-second horizontal visual essay set along the ghats, pairing quiet observational footage and a contemplative Hindi voiceover with subtle captions to reflect on depth, perception, and seeing beyond surface appearances.',
+    services: [
+      'Contemplative Pacing & Tone: Uses unhurried shots and deliberate transitions to let the spoken reflection and ambient mood breathe without rushing the viewer.',
+      'Thematic Visual Progression: Moves from riverfront stillness and water scenes through ghat life, temple/mural imagery, and a slow tilt up a wall mural into a gentle fade-out.',
+      'Clean Subtitle Integration: Keeps captions understated and legible so the visuals and voiceover remain the emotional center.',
+      'Tools Used: Adobe Premiere Pro & DaVinci Resolve'
+    ],
+    metric: '16:9 Widescreen (47s) // Premiere Pro & DaVinci Resolve'
   }
 };
 
